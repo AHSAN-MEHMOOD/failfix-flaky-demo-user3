@@ -1,7 +1,7 @@
 """A tiny calculator module. It exists only so the demo tests have something to test."""
 
 
-def add(a, b):
+def add(a, b)
     return a + b
 
 
